@@ -343,6 +343,7 @@ import { SpinningEarthArcs } from './SpinningEarthArcs';
 import { LinkedInAutomationBrand } from './LinkedInAutomationBrand';
 import { F16IslamabadToTelAviv, TOTAL_FRAMES as F16_TOTAL_FRAMES } from './F16IslamabadToTelAviv';
 import { PakistanToGaza, TOTAL_FRAMES as PAKISTAN_GAZA_TOTAL } from './PakistanToGaza';
+import { SpiralVortexAnimation } from './SpiralVortexAnimation';
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -1759,6 +1760,14 @@ export const RemotionRoot: React.FC = () => {
         id="PakistanToGaza"
         component={PakistanToGaza}
         durationInFrames={PAKISTAN_GAZA_TOTAL}
+        fps={30}
+        width={3840}
+        height={2160}
+      />
+      <Composition
+        id="SpiralVortexAnimation"
+        component={SpiralVortexAnimation}
+        durationInFrames={600}
         fps={30}
         width={3840}
         height={2160}
